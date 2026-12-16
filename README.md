@@ -141,9 +141,17 @@ Open the local Vite URL printed in the terminal (typically `http://localhost:517
 
 ## Screenshots
 
-- **Dashboard & Metric Cards**: [Dashboard View](./screenshots/dashboard.png)
-- **Markdown Editor & Version Bumper**: [Editor Modal](./screenshots/editor.png)
-- **Document Reader View**: [Reader Modal](./screenshots/reader.png)
+### Dashboard & Metric Cards
+![Dashboard View](./screenshots/dashboard.png)
+
+### Create New Publication (Markdown Editor & Version Bumper)
+![Create New Publication Editor Modal](./screenshots/editor.png)
+
+### Edit Technical Publication
+![Edit Technical Publication Modal](./screenshots/edit-publication.png)
+
+### Document Reader View
+![Reader Modal](./screenshots/reader.png)
 
 ---
 
